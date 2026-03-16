@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Code') {
             steps {
-                git 'https://github.com/username/docker-jenkins-project.git'
+                git 'https://github.com/akranjith/docker-jenkins-project.git'
             }
         }
 
