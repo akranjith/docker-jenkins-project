@@ -11,13 +11,13 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                sh 'docker build -t docker-jenkins-app .'
+                sh 'docker build -t docker-jenkins-project .'
             }
         }
 
         stage('Run Container') {
             steps {
-                sh 'docker run -d -p 5000:5000 docker-jenkins-app'
+                sh 'docker run -d -p 5000:5000 docker-jenkins-project'
             }
         }
 
